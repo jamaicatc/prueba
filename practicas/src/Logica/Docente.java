@@ -52,5 +52,6 @@ public class Docente {
         this.apellido = apellido;
     }
 
-    //CRUD de docente, Create, Read, Update, Delete
+    //CRUD de docente, Create, Read, Update,
+    
 }
